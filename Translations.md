@@ -7,6 +7,7 @@
 
 
 # Translation context
+See https://imgur.com/a/Cn4uQox for the number mapping.
 &#35; | Item Label | English
 --- | --- | ---
 1 | betsize.betsize | Bet size
